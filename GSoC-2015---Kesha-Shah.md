@@ -1,3 +1,6 @@
+[Kesha Shah](#kesha-shah)  
+[Divya Upadhyay](#divya-upadhyay)
+
 # Kesha Shah
 ## Short Bio
 I am Kesha Shah, from India (UTC+ 05:30). I am a final year undergraduate from Dhirubhai Ambani Institute of Information and Communication Technology. I am currently a 6-month intern with Morgan Stanley as a part of training for my undergraduation course.
@@ -320,3 +323,279 @@ but it gives me error - `ERROR 2003 (HY000): Can't connect to MySQL server on '5
 - Admin Testing
 #### How does your progress compare to your project schedule?
 - On track.
+
+# Divya Upadhyay
+## Short Bio
+I am a student at National Institute of Technology, Patna, pursuing B.Tech in Computer Science and Engineering.
+
+Ever curious and eager to learn, I am fond of discovering a bit on every byte. Technology and entrepreneurship enthrall me, and so does good food and music.
+
+I am an avid quizzer and like to hold long discussions on trivia (which may also turn into debates, because that is something I like too! :smiley: ).
+
+I have been a Google student Ambassador, a Microsoft Student Partner and am a ShePlusPlus Ambassador. I am a finalist for Red Hat Women in Open Source Academic Award 2016.
+
+I have also co-founded two startups ( delightcakes and hungr.in ) and I am always eager to discuss and appreciate innovative and interesting ideas.
+
+## Profile Links
+[My Personal](http://divyaupadhyay.com/)  
+[Website Github](https://github.com/divyaupadhyay)  
+[Twitter](https://twitter.com/cerebrity)  
+[Facebook](https://facebook.com/divyaupadhyay42)  
+[Linked In](https://www.linkedin.com/pub/divya-upadhyay/47/67/b70)  
+[Email](divyaupadhyay42@gmail.com)  
+
+## GSOC 2015
+
+### Ushahidi Guyana
+I am on the Peace Corps project for Crowdsourcing for the Guyana Deaf Community.
+
+_**Abstract**: The Peace Corps have taken up the task of working with PCVs to educate the differently-abled students of Guyana who are unable to hear. The volunteers identify such students in need and shall upload their location along with other necessary details on the Guyana Crowdsourcing portal. The required information shall be easily available to other PCVs and important notifications shall be sent to Peace Corps for immediate attention._
+
+[Google Melange Project Description](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/phoenix_du/5718998062727168)  
+[Project Proposal](http://divyaupadhyay.com/gsoc)  
+
+### Timeline
+[Project Timeline](http://divyaupadhyay.com/gsoc/#timeline)
+
+### Documentation
+TBA
+
+### Unit Test Results
+TBA
+
+## [GUY] - Weekly Status Report for Week 1
+#### What have you accomplished this week (list specific items accomplished)?
+* Added a custom form with custom form fields specific for Guyana's purpose to build the Student's Report Page (this week's task).
+* Identified using incident_id for roll no.s to be echoed in public listing page.
+* Explored a lot more about Ushahidi, its database and public api.
+#### What issues or roadblocks have you encountered this week?
+* I was wrongly coding the custom form fields, which I got to learn later.
+* Faced an image upload error regarding size.
+* Inconsistency in forms for admin and member in views.
+#### Have they been resolved, and if so, how?
+* Yes, custom form fields can be added from the admin's panel.
+* Other two roadblocks remain.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* I checked for solutions to the problem on forums, it seems to be unresolved there. I am discussing it with my mentors and trying to find a work around.
+#### Is further assistance necessary to resolve existing issues?
+* Yes, my mentors are helping to resolve these.
+#### What do you plan to accomplish next week?
+* In addition to overcoming this week's issues, I will begin the next week's task (data import) as scheduled.
+#### How does your progress compare to your project schedule?
+* On track :smiley:
+
+## [GUY] - Weekly Status Report for Week 3
+#### What have you accomplished this week (list specific items accomplished)?
+* Studied ORM in Kohana
+* Using ORM calls displayed data related to the student for the student listing page
+* Had a meeting with the Rose, the team mentors and PCVs Rachel and Lori to get a clearer perspective of the requirements of the project. Here are the meeting notes.
+#### What issues or roadblocks have you encountered this week?
+* The data displayed is not properly formatted.
+#### Have they been resolved, and if so, how?
+* Not completely, as I am still improving the display format.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Yes, I am exploring more about ORM and improving it.
+#### Is further assistance necessary to resolve existing issues?
+* No
+#### What do you plan to accomplish next week?
+* I have completed the next week's task in the 2nd week itself, so I'll study more about Kohana and overcome all the existing issues.
+#### How does your progress compare to your project schedule?
+* On track :smiley:
+
+## [GUY] - Weekly Status Report for Week 4
+#### What have you accomplished this week (list specific items accomplished)?
+* Flagging locations is completed.
+* Studied Kohana in more detail regarding accessing the database using Model and Controller or by using ORM.
+#### What issues or roadblocks have you encountered this week?
+* Yet to master ORM.
+#### Have they been resolved, and if so, how?
+* Some doubts were cleared as I also examined the code of the existing project in detail.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Yes, I am working on all existing issues in the past weeks.
+#### Is further assistance necessary to resolve existing issues?
+* Yes, my mentors are helping to resolve these.
+#### What do you plan to accomplish next week?
+* Work on issues.
+* Review code and progress.
+* Begin working on Student Profile Page.
+#### How does your progress compare to your project schedule?
+* On track :smiley:
+
+## [GUY] - Weekly Status Report for Week 5
+#### What have you accomplished this week (list specific items accomplished)?
+* After discussion with my mentors, Student Listing task was modified as per their recommendations.
+* Studied respective files for student profile page.
+* Setup pages for documentation and blog.
+#### What issues or roadblocks have you encountered this week?
+* Modifications in student listing enables admin to be able to select fields to be displayed. This task is under progress.
+#### Have they been resolved, and if so, how?
+* Still working.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Yes, I studied the existing project's documentation to understand it in more detail.
+#### Is further assistance necessary to resolve existing issues?
+* Yes, my mentors are helping to resolve these.
+#### What do you plan to accomplish next week?
+* Work on Student Profile Page and Listing.
+#### How does your progress compare to your project schedule?
+* On track with timeline for Student Profile Page, but have one more task alongside which is under progress.
+
+## [GUY] - Weekly Status Report for Week 6
+#### What have you accomplished this week (list specific items accomplished)?
+* Had a meeting with mentors to discuss progress and future plans. Meeting notes are [here](https://drive.google.com/open?id=1xI5PggPxWszo8kF5AuuuN2yrhv1GBg89JiqDcnLO6tI).
+* Received Glass, detoured to Glass development.
+Studied Android and Glassware development from Google developers resources.
+* Set up Android Studio on Linux with GDK and debugged an immersion activity app on the Glass successfully.
+* Discussed the findings for sharing video and closed captioning with my mentors.
+#### What issues or roadblocks have you encountered this week?
+* Youtube glassware has since been disabled, and any similar services are also rendered non-functional.
+#### Have they been resolved, and if so, how?
+* An indirect route of saving the video and uploading is a method, but I shall contact the Glass team for support regarding the permissions.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Yes, I am studying Glassware development to have a better grasp.
+#### Is further assistance necessary to resolve existing issues?
+* No.
+#### What do you plan to accomplish next week?
+* Work on an explanatory video for Glass.
+* Address sharing issues for videos.
+* Study Ushahidi's integration with Android to use Glass in a similar manner.
+#### How does your progress compare to your project schedule?
+* On track.
+
+## [GUY] - Weekly Status Report for Week 7
+#### What have you accomplished this week (list specific items accomplished)?
+* Studied location mapping on Glass and Android using GPS.
+* Shot an explanatory video for using Glass for PCVs.
+* Contacted Glass team regarding Youtube.
+* Worked on unique ids in Ushahidi.
+#### What issues or roadblocks have you encountered this week?
+* None
+#### Have they been resolved, and if so, how?
+* NA
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* NA
+#### Is further assistance necessary to resolve existing issues?
+* NA
+#### What do you plan to accomplish next week?
+* Study Ushahidi's integration with Android to use Glass in a similar manner.
+#### How does your progress compare to your project schedule?
+* On track.
+
+## [GUY] - Weekly Status Report for Week 8
+#### What have you accomplished this week (list specific items accomplished)?
+* Completed and posted an introductory video for Google Glass for PCVs on Youtube. Have a [look](https://www.youtube.com/watch?v=0vGEr6h2jIY&feature=youtu.be) :smiley:
+* Successfully made and ran a map activity for location on Android. (Will be now pairing up with Glass for using the companion phone's GPS)
+* Discussed integration of Glass with Ushahidi with mentors.
+#### What issues or roadblocks have you encountered this week?
+* The Ushahidi app does not support videos as of now and crashes on opening deployment.
+#### Have they been resolved, and if so, how?
+* No
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* I will rebuild app from source on Github to check issues.
+#### Is further assistance necessary to resolve existing issues?
+* NA
+#### What do you plan to accomplish next week?
+* Push code to Github.
+* Get location on Glass.
+* Use Youtube API for integrating videos.
+#### How does your progress compare to your project schedule?
+* On track.
+
+## [GUY] - Weekly Status Report for Week 9
+#### What have you accomplished this week (list specific items accomplished)?
+* Designed workflow on glassware-flow-designer.
+* Had a meeting with mentors to discuss the work and future possibilities.
+* Added video capture to be tagged with latitude and longitude to glassware.
+* Modified mysql.conf.php file for accepting same login as that in deployment for wiki.
+#### What issues or roadblocks have you encountered this week?
+* Facing errors in buildview() in the glassware.
+#### Have they been resolved, and if so, how?
+* No
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Still not resolved.
+#### Is further assistance necessary to resolve existing issues?
+* Yes.
+#### What do you plan to accomplish next week?
+* Get the glassware working to capture videos and save them.
+* Post videos to Youtube.
+#### How does your progress compare to your project schedule?
+* Delayed this week due to moving back to college at the end of vacations. :-| Will make up in the coming week.
+
+## [GUY] - Weekly Status Report for Week 10
+#### What have you accomplished this week (list specific items accomplished)?
+* Installed dokuwiki on localhost. (Also, wrote relevant documentation.)
+* Added code to use authentication credentials of Ushahidi in Dokuwiki in conf/local.php file generated after installation.
+* Added user groups to doku (member, login, admin,superadmin) to align with Ushahidi.
+#### What issues or roadblocks have you encountered this week?
+* User groups were dissimilar on both the platforms.
+* Using similar sha1 hash for passwords on dokuwiki.
+#### Have they been resolved, and if so, how?
+* By observing table structure in roles and roles_users in Ushahidi database, added SQL queries to conf/local.php in dokuwiki to maintain consistency in user groups.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* sha1 issue is still there. I am studying salt patterns to figure out a way.
+#### Is further assistance necessary to resolve existing issues?
+* Yes.
+#### What do you plan to accomplish next week?
+* Show a demo of work till now.
+* Resolve issues in wiki.
+#### How does your progress compare to your project schedule?
+* On track.
+
+## [GUY] - Weekly Status Report for Week 11
+#### What have you accomplished this week (list specific items accomplished)?
+* Developed glassware to capture video and save to storage.
+* By changing password in Ushahidi database to sha1 format, I was able to allow login into Dokuwiki Training Manual using email and password as used for login on Ushahidi. This is not the best method though, as sha1 can be decrypted back.
+#### What issues or roadblocks have you encountered this week?
+* Glassware crashes on tagging location.
+* Did not understand how to include same salt as Ushahidi for Dokuwiki.
+#### Have they been resolved, and if so, how?
+* No.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Yes, they still exist. I am still working to improve the performance and to upload the stored video to drive. For salt patterns, I am studying relevant documentations.
+#### Is further assistance necessary to resolve existing issues?
+* Yes.
+#### What do you plan to accomplish next week?
+* Upload video to drive through Glassware.
+* Discuss salt issue with mentors to come to a concluding solution.
+#### How does your progress compare to your project schedule?
+* On track.
+
+## Weekly Status Report for Week 12
+#### What have you accomplished this week (list specific items accomplished)?
+* Added field for unique roll no.
+* Worked on adding alerts and actions.
+* Added function for Volunteer button.
+#### What issues or roadblocks have you encountered this week?
+* In admin/manage/actions , setting an email address for sending emails does not work.
+#### Have they been resolved, and if so, how?
+* No.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Discussed issue with mentors and working on it still.
+#### Is further assistance necessary to resolve existing issues?
+* Yes.
+#### What do you plan to accomplish next week?
+* Complete internal and external documentation and unit tests.
+* Prepare for demo to be given on Wednesday.
+* Send PRs and indicate issues.
+#### How does your progress compare to your project schedule?
+* On track.
+
+## [GUY] - Weekly Status Report for Week 12
+#### What have you accomplished this week (list specific items accomplished)?
+* Volunteering button upon click adds rows corresponding to user_id for multiple users too for a particular incident_id.
+* Cancel button reverts back the volunteering status.
+* Completed documentation.
+* Submitted evaluation.
+* Presented demo.
+* Pushed code to Github.
+#### What issues or roadblocks have you encountered this week?
+* Session handling creates an issue for auth_user when not logged in.
+#### Have they been resolved, and if so, how?
+* No.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Working on it still.
+#### Is further assistance necessary to resolve existing issues?
+* Yes.
+#### What do you plan to accomplish next week?
+* Fix issues.
+#### How does your progress compare to your project schedule?
+* On track.
