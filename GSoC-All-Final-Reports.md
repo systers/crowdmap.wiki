@@ -1,5 +1,40 @@
-[Jennifer Parak](#jennifer-parak)  
-[Julia Proft](#julia-proft)
+[Divya Upadhyay 2016](#divya-upadhyay)  
+[Jennifer Parak 2014](#jennifer-parak)  
+[Julia Proft 2014](#julia-proft)
+
+# Divya Upadhyay - [GIS Crowd] - Final Status Report
+
+## Crowdsourcing for the Guyana Deaf Community 
+## Google Glass Integration
+
+### Overview
+### Aim of the Project: 
+The Peace Corps have taken up the task of working with PCVs to educate the differently abled students of Guyana who are unable to hear. The volunteers identify such students in need and shall upload their location along with other necessary details on the Guyana Crowdsourcing portal. I worked on this project last year to build the portal using Ushahidi. For implementing GIS, integration of Google Glass with the Ushahidi Portal was desired. This shall serve to post images and videos of differently abled students on the map. Closed Captioning to aid communication using Glass shall also be implemented as a Glassware.
+
+The project involved utilizing Google Glass, an OHMD to assist the PCVs in some of their activities in Guyana.
+
+### Accomplishments
+I built two user friendly and efficient glasswares for the accomplishment of the aims:
+* Glassware for taking pictures, videos , tagging the media with location and title input through speech. 
+* Glassware for Closed Captioning
+
+[Link to my progress reports throughout the program.](http://systers.org/systers-dev/doku.php/divya_upadhyay#progress_reports1)
+
+It was a lot of fun building them!
+
+[Detailed report and links to code](https://docs.google.com/document/d/1PTG6unBaPd0x2UoSmHDra9GXjxSm1EM67kpNZcV4QOg/edit?usp=sharing)
+
+## Challenges
+Glass overheats a lot and also very quickly. This causes interruptions in usage, as it needs to cool down to properly function again. Also, as it heats up, it can be uncomfortable to wear. 
+Towards the end of the summers, the reflective coating of Glass began to wear off due to heat and humidity.
+
+## Take-Aways 
+The best take-away is the experience which is absolutely amazing. Working with an awesome and motivated community always kept me inspired. I am very grateful to my mentor Julia Proft for being amazingly supportive and helpful. It has been a pleasure to be her student. :)
+
+I also thank Rose Robinson for her guidance and vision for this project. Last but not the least, Maybellin Burgos! Thank you for your commendable efforts for running this program so smoothly.
+
+### Overall Experience
+Once a Syster, always a Syster :) I love this community and I feel blessed to be a part of it. I am absolutely honored to have associated with Systers for two brilliant summers. The learnings from this experience have already changed my life in so many ways and will surely stay with me forever.
 
 # Jennifer Parak
 ## My Google Summer of Code 2014 
